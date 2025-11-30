@@ -1,0 +1,13 @@
+project_id = "devops-pr"
+region     = "asia-south1"
+vpc_name   = "my-vpc"
+gcp_service_list = [
+  "cloudresourcemanager.googleapis.com",
+  "iam.googleapis.com",
+  "compute.googleapis.com",
+  "container.googleapis.com",
+]
+environment      = "dev"
+gke_num_nodes    = 1
+gke_machine_type = "e2-medium"
+gke_preemptible  = false
